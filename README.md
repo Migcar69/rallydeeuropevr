@@ -9,6 +9,8 @@ front of you and a working 3D rear-view mirror.
 > A fan project, not affiliated with or endorsed by Prism Arts. "Rally de Europe" is a trademark of its respective
 > owners. This repository does **not** contain the game or any part of it.
 
+☕ **Enjoying this mod?** If you'd like to say thanks, you can buy me a coffee on [Ko-fi](https://ko-fi.com/migcar69). Every coffee keeps the next PS1 game coming to VR. Thank you!
+
 ## Requirements
 
 - **Your own copy of the game**: Rally de Europe, **Japanese release (SLPS-02679)**, as a `.cue` + `.bin` disc image
