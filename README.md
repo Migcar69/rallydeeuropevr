@@ -15,8 +15,8 @@ front of you and a working 3D rear-view mirror.
   made from your CD (full 2352-byte sector copy). Other releases do not work: the program tells you at startup.
   `.iso`, `.chd` and `.pbp` are not supported (convert them to `.bin`/`.cue`).
 - Windows 10/11 64-bit, a DirectX 11 graphics card.
-- A PC VR headset with an **OpenXR runtime** (SteamVR, or the Meta / Oculus PC app). Tested with **PS VR2** through
-  SteamVR.
+- A PC VR headset with an **OpenXR runtime** (SteamVR, or the Meta / Oculus PC app). Tested with **PS VR2**,
+  **Pico Neo 3 Link** and **Oculus Rift S** (through SteamVR).
 - A **gamepad**: a DualSense (USB or Bluetooth, read directly: no Steam Input needed, analog triggers, vibration and
   adaptive trigger resistance) or any XInput pad (Xbox and compatibles). Without a pad the VR motion controllers are
   used as one.
